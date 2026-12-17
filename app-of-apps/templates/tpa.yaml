@@ -35,7 +35,7 @@ spec:
   source:
     chart: redhat-trusted-profile-analyzer
     repoURL: https://charts.openshift.io/
-    targetRevision: "1.2.6"
+    targetRevision: "1.2.9"
     helm:
       valuesObject:
         appDomain: {{ .Values.tpa.appDomain }}
